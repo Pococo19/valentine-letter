@@ -48,7 +48,7 @@ noBtn.addEventListener("click", () => {
     if (stage !== 2) return;
     
     // Change cat image to oh.PNG
-    catImg.src = "oh.PNG";
+    catImg.src = "uh.jpg";
     
     yesScale += 0.2;
 
@@ -72,7 +72,7 @@ yesBtn.addEventListener("click", () => {
         // Change the title for stage 2
         title.textContent = "Will you be my Valentine?";
         if (noScale == 1) {
-            catImg.src = "valentine.PNG";
+            catImg.src = "valentine.jpg";
         } else {
             catImg.src = "cat_heart.gif";
         }
